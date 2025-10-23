@@ -1,6 +1,3 @@
-# they are immutables 
-# () <--- we use in tuples 
-
 masala_spices = ("cardimom","cloves","cinnamon")
 (s1,s2,s3) = masala_spices
 print(f"main masala Spices:{s1} , {s2} , {s3}")
